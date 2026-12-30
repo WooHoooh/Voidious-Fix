@@ -1,0 +1,19 @@
+{
+    "geode": "5.0.0",
+    "gd": { "win": "2.2091", "android": "2.2091" },
+    "version": "v1.0.0",
+    "id": "lumin.click-view",
+    "name": "Click View",
+    "developer": "Lumin",
+    "description": "Shows your inputs, CPS and click count on screen.",
+    "settings": {
+        "enabled": { "type": "bool", "name": "Show overlay", "default": true },
+        "pos-x": { "type": "float", "name": "Horizontal position (%)", "default": 2.0, "min": 0.0, "max": 100.0 },
+        "pos-y": { "type": "float", "name": "Vertical position (%)", "default": 92.0, "min": 0.0, "max": 100.0 },
+        "scale": { "type": "float", "name": "Size", "default": 1.0, "min": 0.4, "max": 2.5 },
+        "opacity": { "type": "int", "name": "Opacity", "default": 190, "min": 30, "max": 255 },
+        "press-color": { "type": "color", "name": "Pressed color", "default": "#8a5cff" },
+        "show-stats": { "type": "bool", "name": "Show CPS and clicks", "default": true },
+        "reset-on-attempt": { "type": "bool", "name": "Reset clicks each attempt", "default": true }
+    }
+}
